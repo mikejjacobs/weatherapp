@@ -2,6 +2,7 @@ body {
     background-color: #f5f5ef;
 }
 
+/* Main logo container*/
 #weatherbee-img-div {
     display: flex;
     align-items: center;
@@ -10,6 +11,7 @@ body {
     height: auto;
 }
 
+/* Main logo */
 #weatherbee-img-div img {
     max-width: 100%;
     max-height: 200px;
@@ -17,6 +19,7 @@ body {
     padding-bottom: 2vh;
 }
 
+/*Website name*/
 #header {
     font-family: Arial, Helvetica, sans-serif;
     text-align: center;
@@ -26,24 +29,50 @@ body {
     border: 0px;
 }
 
-.input-container {
+/* Search bar and unit conversion */
+#search-and-conversion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* The input form */
+#input-container {
     display: flex;
     flex-direction: column;
     align-items: center;
-    height: 100vh;
     gap: 20px;
-    flex-direction: column;
 }
 
+/* Weather input bar */
 #weather-input {
     width: 50vw;
-    height: 5vh;
     font-size: 2rem;
+}
+
+/* Class for weather input and unit selector */
+.input-selectors {
+    height: 5vh;
     border-radius: 10px;
 }
 
+/* The lookup weather button obviously :) */
 #lookup-weather-button {
     width: 30vw;
     height: 6vh;
     font-size: clamp(0.5rem, 3.5vw, 2rem);
+}
+
+/* Weather results div */
+#weather-results {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2.5rem;
+    text-align: center;
+    padding-top: 3vh;
+}
+
+/* Unit selector */
+#unit-selector {
+    font-size: 1.2rem;
 }

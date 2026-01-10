@@ -8,13 +8,25 @@
     </head>
     <body>
         <h1 id="header">WeatherBee!</h1>
+        <!--Site logo-->
         <div id="weatherbee-img-div">
-            <img src="weatherbee.png"></img>
+            <img src="weatherbee.png">
         </div>
-        <div class="input-container">
-            <input id="weather-input">
-            <button id="lookup-weather-button">Look Up Weather</button>
-        </div>
+        <!--Weather submission form-->
+        <form id="input-container">
+            <div id="search-and-conversion">
+                <!--The city input bar-->
+                <input id="weather-input" class="input-selectors" required>
+                <!--The unit selector-->
+                <select id="unit-selector" class="input-selectors">
+                    <option value="metric">Celsius</option>
+                    <option value="imperial">Fahrenheit</option>
+                </select>
+            </div>
+            <button id="lookup-weather-button" type="submit">Look Up Weather</button>
+        </form>
+        <!--This is where the weather results show-->
+        <div id="weather-results"></div>
         <script src="script.js"></script>
     </body>
 </html>
